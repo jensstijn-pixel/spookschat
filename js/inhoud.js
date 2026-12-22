@@ -73,19 +73,28 @@ export const PLEKKEN = [
 
 // `sec` = hoe lang een opdracht in het echt ongeveer duurt, inclusief uitleg en gegiechel.
 // `timer` = de kapitein roept zelf stop. Zonder timer drukt de volwassene op Klaar.
+// sec = verwachte duur. Met timer: uitleg + timer + afronding. min = minstens zoveel kinderen nodig.
 export const KLUSSEN = [
-  { id: 'storm', naam: 'Storm op zee', sec: 60, timer: 30, stem: '[excited] Storm op zee! Iedereen gaat op één been staan. Wie omvalt, mag meteen weer meedoen. Volhouden, tot ik stop zeg!' },
-  { id: 'stil', naam: 'Vijandelijk schip', sec: 60, timer: 30, stem: '[whispers] Sssst! Er vaart een vijandelijk schip langs. Iedereen plat op de grond, en muisstil. Wie hoor ik daar lachen?' },
-  { id: 'dek', naam: 'Dek schrobben', sec: 55, timer: 25, stem: '[excited] Het dek moet geschrobd! Allemaal op je knieën, en poetsen met je mouw. Harder! Ik wil mijn baard erin kunnen zien!' },
-  { id: 'schip', naam: 'Maak een schip', sec: 110, stem: '[excited] Maak samen één groot schip. Iemand is de mast, iemand is het anker, en iemand is de meeuw. Klaar? Dan roepen jullie: schip ahoi!' },
-  { id: 'lied', naam: 'Zing voor de kapitein', sec: 75, timer: 35, stem: '[scared] Het is hier zo donker. Zingen jullie iets voor me? Het maakt niet uit wat, als het maar hard is!' },
-  { id: 'haaien', naam: 'Haaien', sec: 60, timer: 20, stem: '[scared] De haaien komen! Niemand mag de vloer nog raken. Zoek snel een kussen of een kleed om op te staan. Vijf, vier, drie, twee, één!' },
-  { id: 'rij', naam: 'Van klein naar groot', sec: 90, stem: '[whispers] Ga op een rij staan, van klein naar groot. Maar zonder te praten! Want de papegaai luistert mee.' },
-  { id: 'krab', naam: 'Krabbenloop', sec: 80, timer: 40, stem: '[playful] Laat eens zien hoe een krab loopt. Nee, zijwaarts! Allemaal naar de overkant van de kamer, en weer terug.' },
-  { id: 'groet', naam: 'Geheime groet', sec: 120, stem: '[mischievous] Een echte bemanning heeft een geheime groet. Verzin er samen een. Met je handen, met je ellebogen, of met je billen. Dat maakt mij niet uit!' },
-  { id: 'kring', naam: 'Zonder handen', sec: 110, stem: '[playful] Pak een knuffel of een sok, en ga in een kring staan. Geef hem de hele kring rond. Maar niemand mag zijn handen gebruiken!' },
-  { id: 'vies', naam: 'Het allervieste', sec: 130, stem: '[curious] Vertel me eens. Wat is het allervieste dat jullie ooit gegeten hebben? Om de beurt. Ik begin: [disgusted] scheepsbeschuit, met wormen.' },
-  { id: 'spook', naam: 'Spookgeluid', sec: 80, stem: '[mischievous] Wie kan het langst spoken? In één adem! Doe mij maar na. Oeoeoeoeoe!' },
+  { id: 'storm', naam: 'Storm op zee', sec: 43, timer: 30, stem: '[excited] Storm op zee! Iedereen gaat op één been staan. Wie omvalt, mag meteen weer meedoen. Volhouden, tot ik stop zeg!' },
+  { id: 'stil', naam: 'Vijandelijk schip', sec: 43, timer: 30, stem: '[whispers] Sssst! Er vaart een vijandelijk schip langs. Iedereen plat op de grond, en muisstil. Wie hoor ik daar lachen?' },
+  { id: 'dek', naam: 'Dek schrobben', sec: 37, timer: 25, stem: '[excited] Het dek moet geschrobd! Allemaal op je knieën, en poetsen met je mouw. Harder! Ik wil mijn baard erin kunnen zien!' },
+  { id: 'schip', naam: 'Maak een schip', sec: 90, min: 3, stem: '[excited] Maak samen één groot schip. Iemand is de mast, iemand is het anker, en iemand is de meeuw. Klaar? Dan roepen jullie: schip ahoi!' },
+  { id: 'lied', naam: 'Zing voor de kapitein', sec: 56, timer: 45, stem: '[scared] Het is hier zo donker. Zingen jullie iets voor me? Het maakt niet uit wat, als het maar hard is!' },
+  { id: 'haaien', naam: 'Haaien', sec: 35, timer: 20, stem: '[scared] De haaien komen! Niemand mag de vloer nog raken. Zoek snel een kussen of een kleed om op te staan. Vijf, vier, drie, twee, één!' },
+  { id: 'rij', naam: 'Van klein naar groot', sec: 75, min: 3, stem: '[whispers] Ga op een rij staan, van klein naar groot. Maar zonder te praten! Want de papegaai luistert mee.' },
+  { id: 'krab', naam: 'Krabbenloop', sec: 52, timer: 40, stem: '[playful] Laat eens zien hoe een krab loopt. Nee, zijwaarts! Allemaal naar de overkant van de kamer, en weer terug.' },
+  { id: 'groet', naam: 'Geheime groet', sec: 95, min: 2, stem: '[mischievous] Een echte bemanning heeft een geheime groet. Verzin er samen een. Met je handen, met je ellebogen, of met je billen. Dat maakt mij niet uit!' },
+  { id: 'kring', naam: 'Zonder handen', sec: 90, min: 3, stem: '[playful] Pak een knuffel of een sok, en ga in een kring staan. Geef hem de hele kring rond. Maar niemand mag zijn handen gebruiken!' },
+  { id: 'vies', naam: 'Het allervieste', sec: 105, stem: '[curious] Vertel me eens. Wat is het allervieste dat jullie ooit gegeten hebben? Om de beurt. Ik begin: [disgusted] scheepsbeschuit, met wormen.' },
+  { id: 'spook', naam: 'Spookgeluid', sec: 60, stem: '[mischievous] Wie kan het langst spoken? In één adem! Doe mij maar na. Oeoeoeoeoe!' },
+  { id: 'vlot', naam: 'Bouw een vlot', sec: 103, timer: 90, stem: '[excited] Ik heb een vlot nodig! Pak kussens, en bouw er samen een. Groot genoeg voor iedereen. En niemand valt in het water!' },
+  { id: 'na', naam: 'Doe mij na', sec: 87, timer: 75, min: 2, stem: '[playful] Eén matroos doet een gekke beweging voor. De rest doet hem na. En dan is de volgende aan de beurt. Ik doe ook mee!' },
+  { id: 'fluister', naam: 'Doorfluisteren', sec: 100, min: 4, stem: '[whispers] Ga in een kring zitten. De kapitein van dienst fluistert iets geks in het oor van een matroos. Zo gaat het de hele kring rond. Wat komt eruit?' },
+  { id: 'blauw', naam: 'Maak een zee', sec: 87, timer: 75, stem: '[moved] Ik mis de zee zo. Zoeken jullie allemaal iets blauws? Leg het hier op de grond. Dan maken we samen een zee.' },
+  { id: 'dier', naam: 'Dieren raden', sec: 133, timer: 120, min: 2, stem: '[curious] Op mijn schip reisden allerlei dieren mee. Doe om de beurt een dier na, maar zonder geluid. De rest mag raden!' },
+  { id: 'roei', naam: 'Roeien', sec: 59, timer: 45, stem: '[excited] Allemaal achter elkaar zitten, in één lange boot. En roeien! En één, en twee! En één, en twee! Sneller, er komt een walvis aan!' },
+  { id: 'stoelen', naam: 'Stoelen tellen', sec: 80, stem: '[curious] Ik wil iets weten. Hoeveel stoelen zijn er op dit schip? Tel ze allemaal, en kom het mij vertellen. Maar wel lopen, niet rennen!' },
+  { id: 'mop', naam: 'Vertel een mop', sec: 80, stem: '[playful] Ik heb al driehonderd jaar geen mop meer gehoord. Wie weet er een? Vertel hem hier, lekker hard. Slechte moppen mogen ook!' },
 ];
 
 export const VERHAAL = {

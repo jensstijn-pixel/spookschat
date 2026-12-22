@@ -3,7 +3,7 @@ import { KLUSSEN, SYMBOLEN } from './inhoud.js';
 
 // Aannames over tempo, in seconden. Nog niet gemeten op echte feestjes: het testverslag aan het
 // eind van een spel is er om deze getallen bij te stellen.
-export const TEMPO = { intro: 75, ronde: 150, eind: 210, wissel: 8 };
+export const TEMPO = { intro: 75, ronde: 150, eind: 165, wissel: 3 };
 export const DUUR = { min: 20, max: 45, stap: 5 };
 const MIN_RONDES = 4;
 
@@ -44,15 +44,17 @@ export function klusFactor(s) {
   return (2 + v.reduce((a, b) => a + b, 0)) / (2 + v.length);
 }
 
+// Klussen met een timer duren altijd even lang; de rest hangt van de groep af.
+const klusDuur = (s, k) => (k.timer ? k.sec : k.sec * klusFactor(s)) + TEMPO.wissel;
 export const nodig = (s) => over(s) * rondeTijd(s) + TEMPO.eind;
 export const prognose = (s, nu) => {
-  const klussen = s.wachtrij.reduce((a, id) => a + KLUSSEN.find((k) => k.id === id).sec * klusFactor(s), 0);
+  const klussen = s.wachtrij.reduce((a, id) => a + klusDuur(s, KLUSSEN.find((k) => k.id === id)), 0);
   return nu + (nodig(s) + klussen) * 1000;
 };
 
 function besteKlussen(s, budget, rng) {
-  const f = klusFactor(s);
-  const vrij = schud(KLUSSEN.filter((k) => !s.gedaan.includes(k.id)), rng).map((k) => ({ id: k.id, t: k.sec * f + TEMPO.wissel }));
+  const kinderen = s.namen.length || 99;
+  const vrij = schud(KLUSSEN.filter((k) => !s.gedaan.includes(k.id) && kinderen >= (k.min || 1)), rng).map((k) => ({ id: k.id, t: klusDuur(s, k) }));
   let best = { ids: [], fout: Math.abs(budget) };
   const probeer = (ids, som) => { const fout = Math.abs(budget - som); if (fout < best.fout - 1) best = { ids, fout }; };
   for (let a = 0; a < vrij.length; a++) {

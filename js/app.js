@@ -40,7 +40,7 @@ const schermen = {
     ouder('start', `<h1 class="merk">${ic('stralen', 'stralen')}Spookschat${ic('stralen', 'stralen')}</h1>
       <div class="kust"><div class="spookvak"></div>${brief('ster')}</div>
       <h2>Er zit een spook in je telefoon. En een schat in je huis.</h2>
-      <p>Een speurtocht voor je kinderfeestje. Geen printer, vijf minuten klaarzetten, en de schat wordt gevonden rond de tijd die jij kiest.</p>
+      <p>Een speurtocht voor je kinderfeestje. Geen printer, alleen plakbriefjes en een stift. En de schat wordt gevonden rond de tijd die jij kiest.</p>
       <div class="onder">${loopt ? `<button class="knop door" data-doe="hervat">Verder met de speurtocht${ic('volgende')}</button><button class="knop tweede" data-doe="opnieuw">Nieuwe klaarzetten</button>`
         : opzet.route ? `<button class="knop door" data-doe="briefjes">Verder met klaarzetten${ic('volgende')}</button><button class="knop tweede" data-doe="opnieuw">Opnieuw beginnen</button>`
         : `<button class="knop door" data-doe="tijd">Speurtocht klaarzetten${ic('volgende')}</button>`}
@@ -189,7 +189,7 @@ async function faseKlus(id) {
   }, 100);
 }
 function klusKlaar(overgeslagen = false) {
-  const id = spel.wachtrij.shift(); if (id) { spel.gedaan.push(id); if (!overgeslagen && spel.klusStart) spel.klusTempo.push(+((Date.now() - spel.klusStart) / 1000 / KLUSSEN.find((k) => k.id === id).sec).toFixed(2)); }
+  const id = spel.wachtrij.shift(); if (id) { spel.gedaan.push(id); const k = KLUSSEN.find((x) => x.id === id); if (!overgeslagen && spel.klusStart && !k.timer) spel.klusTempo.push(+((Date.now() - spel.klusStart) / 1000 / k.sec).toFixed(2)); }
   spel.klusStart = null; spel.klusEind = null; opslaan(); volgendeKlus();
 }
 

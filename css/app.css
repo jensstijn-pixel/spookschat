@@ -192,7 +192,8 @@ output { font: 810 clamp(54px, 18.6vw, 75px)/1 var(--basis); letter-spacing: -.0
 .kind[data-fase=kiezen] h2 { margin: 8px 0 18px; font-size: clamp(30px, 9.4vw, 38px); }
 .keuze { --maat: min(34vw, 150px, calc((100dvh - 300px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) / 4 - 12px)); display: grid; grid-template-columns: repeat(2, var(--maat)); gap: 12px 36px; }
 .keuze.n6 { --maat: min(34vw, 150px, calc((100dvh - 300px) / 3 - 12px)); }
-.keuze.n2 { --maat: min(38vw, 170px); margin-top: 8dvh; }
+.proef { font-size: 18px; font-weight: 600; color: var(--licht); max-width: 30ch; }
+.keuze.n2 { --maat: min(38vw, 170px); margin-top: 5dvh; }
 .keuze button { position: relative; min-width: 0; min-height: 0; width: var(--maat); }
 .keuze .briefje { width: 100%; filter: drop-shadow(0 6px 0 #00151652); transform: rotate(-4deg); }
 .keuze button:nth-child(2n) .briefje { transform: rotate(4deg); }

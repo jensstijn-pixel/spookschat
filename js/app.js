@@ -156,7 +156,7 @@ async function faseRaadsel(opnieuw = true) {
   if (opnieuw) { await wacht(250); if (g === beurtnr) zeg(id); }
 }
 function faseKiezen() {
-  kind('kiezen', `<h2>Wat staat er op het briefje?</h2><div class="keuze n${spel.route.length}">${[...spel.route].sort((a, b) => volgordeVan(a) - volgordeVan(b)).map((r) => { const af = r.status !== 'open'; return `<button data-doe="kies" data-n="${r.symbool}" ${af ? 'disabled' : ''} aria-label="${r.symbool}${af ? ', al gevonden' : ''}">${brief(r.symbool)}${af ? `<span class="vak">${ic('vink')}</span>` : ''}</button>`; }).join('')}</div><div class="onder"><button class="knop tweede" data-doe="terugraadsel">${ic('terug')}Terug naar het raadsel</button></div>`);
+  kind('kiezen', `<h2>Wat staat er op het briefje?</h2>${spel.demo ? `<p class="proef">In dit proefrondje hangt er niets. Op dit briefje zou ${{ oog: 'een oog', ster: 'een ster' }[spel.route[spel.i].symbool]} staan.</p>` : ''}<div class="keuze n${spel.route.length}">${[...spel.route].sort((a, b) => volgordeVan(a) - volgordeVan(b)).map((r) => { const af = r.status !== 'open'; return `<button data-doe="kies" data-n="${r.symbool}" ${af ? 'disabled' : ''} aria-label="${r.symbool}${af ? ', al gevonden' : ''}">${brief(r.symbool)}${af ? `<span class="vak">${ic('vink')}</span>` : ''}</button>`; }).join('')}</div><div class="onder"><button class="knop tweede" data-doe="terugraadsel">${ic('terug')}Terug naar het raadsel</button></div>`);
 }
 const volgordeVan = (r) => SYMBOLEN.findIndex((s) => s.id === r.symbool);
 async function kies(sym, knop) {

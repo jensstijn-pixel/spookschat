@@ -265,8 +265,9 @@ output { font: 810 clamp(54px, 18.6vw, 75px)/1 var(--basis); letter-spacing: -.0
 
 @media (hover: hover) and (pointer: fine) { .plekken button:not(:disabled):hover, .keuzerij button:hover, .rijen button:hover { border-color: var(--zee); } }
 @media (max-width: 349px) { h1.merk { font-size: 39px; } .ouder p { font-size: 16px; } .knop { font-size: 17px; } .kind .knop { font-size: 21px; } .duo .knop { font-size: 15px; } .plekken { gap: 6px; } .meter { gap: 7px; font-size: 14px; } .meter div { gap: 3px; } }
+@media (max-height: 740px) { .kind[data-fase=klaar] .inhoud > .onder { position: static; background: none; padding-top: 10px; } .kind[data-fase=klaar] .spookvak { height: 13dvh; min-height: 70px; } }
 /* Lage schermen: de tekst gaat voor, de kapitein maakt plaats. */
-@media (max-height: 620px) { .kind[data-fase=klaar] .inhoud > .onder { position: static; } .keuze { --maat: min(25vw, 84px); grid-template-columns: repeat(3, var(--maat)); gap: 10px 18px; } .kind .knop { min-height: 58px; } .kind .spookvak { min-height: 70px; height: calc((15 + 6 * var(--p, 0)) * 1dvh); margin-bottom: 8px; } .golf { margin: 6px 0; } .trommen { margin-top: 10px; } }
+@media (max-height: 620px) { .keuze { --maat: min(25vw, 84px); grid-template-columns: repeat(3, var(--maat)); gap: 10px 18px; } .kind .knop { min-height: 58px; } .kind .spookvak { min-height: 70px; height: calc((15 + 6 * var(--p, 0)) * 1dvh); margin-bottom: 8px; } .golf { margin: 6px 0; } .trommen { margin-top: 10px; } }
 /* Gekantelde telefoon: kapitein links, tekst rechts. */
 @media (orientation: landscape) and (max-height: 500px) {
   .kind { display: grid; grid-template: auto 1fr / 32% 1fr; column-gap: 20px; }

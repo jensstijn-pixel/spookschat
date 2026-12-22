@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="papier" x1=".2" y1=".1" x2=".4" y2="1">
+      <stop stop-color="#ffdf4e"/><stop offset=".12" stop-color="#ffe76c"/>
+      <stop offset=".68" stop-color="#ffeb7b"/><stop offset="1" stop-color="#ffdf54"/>
+    </linearGradient>
+    <linearGradient id="krul" x1=".1" y1=".3" x2=".65" y2=".75">
+      <stop stop-color="#ffdd4f"/><stop offset="1" stop-color="#fff5aa"/>
+    </linearGradient>
+  </defs>
+  <path d="M1 1H99L98 79Q92 91 80 98L2 99Z" fill="url(#papier)"/>
+  <path d="M1 1H99L98.8 15 1.2 16Z" fill="#efb623" opacity=".19"/>
+  <path d="M71 99Q78 94 78 81L98 79 80 98Z" fill="#e69f18" opacity=".48"/>
+  <path d="M76 98Q83 93 82 80L98 79Q90 93 76 98" fill="url(#krul)"/>
+</svg>

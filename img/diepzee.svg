@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" fill="none" stroke-linecap="round">
+  <defs>
+    <radialGradient id="zee" cx=".49" cy=".25" r=".76">
+      <stop stop-color="#09484d"/><stop offset=".44" stop-color="#06333d"/><stop offset=".8" stop-color="#052b36"/><stop offset="1" stop-color="#031f2c"/>
+    </radialGradient>
+    <linearGradient id="licht" x2="0" y2="1">
+      <stop stop-color="#7effd3" stop-opacity=".085"/><stop offset="1" stop-color="#69ffef" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stof" width="154" height="180" patternUnits="userSpaceOnUse">
+      <g fill="#a5ffde">
+        <circle cx="20" cy="4" r="1"/><circle cx="61" cy="74" r="1.5"/><circle cx="141" cy="166" r=".8"/>
+        <circle cx="126" cy="93" r="1"/><circle cx="13" cy="146" r="2"/><circle cx="87" cy="172" r="1.1"/>
+        <circle cx="132" cy="35" r="1.8"/><circle cx="83" cy="19" r="1"/><circle cx="97" cy="102" r=".9"/>
+      </g>
+    </pattern>
+    <path id="ster" fill="#9bffdb" d="M0-12C1-3 2-2 9 0 2 1 1 4 0 12-1 4-2 1-9 0-2-2-1-3 0-12"/>
+    <g id="bel" stroke="#95ffe4">
+      <circle r="9" stroke-opacity=".45" stroke-width="1.5"/><path d="M-5-3q1-2 4-3" stroke-width="2"/>
+    </g>
+    <g id="wier" fill="currentColor">
+      <path d="M-8 5Q-39-85 0-150C25-193-8-236 7-273 5-212 52-202 15-124-3-81 19-44 23 1Z"/>
+      <path d="M-2-4c-4-60 39-66 37-118-1-34 34-61 36-92 19 47-17 74-12 127 4 40-35 45-36 91Zm24-3c22-54 42-31 63-104 13 62-27 76-32 113Z"/>
+    </g>
+  </defs>
+  <path fill="url(#zee)" d="M0 0h390v844H0z"/>
+  <path fill="url(#licht)" d="M62 0 0 224v202L110 0Zm68 0L32 554l142-554Zm99 0-12 364L299 0Zm98 0L206 569 379 0Z"/>
+  <path fill="url(#stof)" opacity=".21" d="M0 0h390v844H0z"/>
+  <g opacity=".8">
+    <use href="#ster" x="48" y="146"/><use href="#ster" x="352" y="261"/><use href="#ster" transform="translate(359 98) scale(.65)"/>
+    <use href="#ster" transform="translate(22 374) scale(.65)"/><use href="#ster" transform="translate(368 593) scale(.8)"/>
+    <use href="#ster" transform="translate(62 618) scale(.7)"/>
+    <use href="#bel" x="23" y="216"/><use href="#bel" transform="translate(39 241) scale(.45)"/>
+    <use href="#bel" transform="translate(344 170) scale(.4)"/><use href="#bel" transform="translate(326 197) scale(.8)"/>
+    <use href="#bel" transform="translate(374 418) scale(1.3)"/><use href="#bel" transform="translate(27 557) scale(.55)"/>
+    <use href="#bel" transform="translate(45 579) scale(.85)"/>
+  </g>
+  <g color="#0b4850" opacity=".64">
+    <use href="#wier" transform="translate(4 825) rotate(4)"/><use href="#wier" transform="translate(374 828) scale(-.84 1.15) rotate(9)"/>
+  </g>
+  <g color="#001823">
+    <use href="#wier" transform="translate(-10 867) scale(.95 .85)"/><use href="#wier" transform="translate(392 864) scale(-1 .92)"/>
+    <path d="M0 788q28-5 52 23 29-20 83 21 16-21 77-3 51-32 78-21 43-49 100-23v59H0Z" fill="currentColor"/>
+  </g>
+</svg>

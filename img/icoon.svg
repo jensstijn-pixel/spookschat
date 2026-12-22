@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="naam">
+  <title id="naam">Kapitein Kraakbeen</title>
+  <defs>
+    <radialGradient id="schijn" cx=".49" cy=".35" r=".67">
+      <stop stop-color="#ebfff1"/><stop offset=".61" stop-color="#98ffda"/><stop offset="1" stop-color="#38c9bc"/>
+    </radialGradient>
+    <linearGradient id="nevel" x2=".28" y2="1">
+      <stop stop-color="#acffe4"/><stop offset=".63" stop-color="#62ead1"/><stop offset="1" stop-color="#48d6ca" stop-opacity=".64"/>
+    </linearGradient>
+    <linearGradient id="hand" x2=".28" y2="1">
+      <stop stop-color="#acffe4"/><stop offset=".6" stop-color="#62ead1"/><stop offset="1" stop-color="#48d6ca"/>
+    </linearGradient>
+    <linearGradient id="schuim" x2=".1" y2="1">
+      <stop stop-color="#ffffea"/><stop offset=".62" stop-color="#e6ffec"/><stop offset="1" stop-color="#b5ffdf"/>
+    </linearGradient>
+    <linearGradient id="vilt" x1=".45" x2=".55" y2="1">
+      <stop stop-color="#184856"/><stop offset="1" stop-color="#072534"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#073640"/>
+  <g transform="translate(-10 48) scale(2.68)" stroke-linecap="round" stroke-linejoin="round">
+    <g id="lijf">
+      <path d="M92 277C69 160 108 90 205 91c98 1 124 98 91 188-11 38-32 73-25 91-25 15-114 19-160-37q-15-19-19-56Z" fill="url(#schijn)"/>
+      <path d="M93 276C79 204 91 157 114 130m181 150c20-54 17-106 0-135" stroke="#dcfff0" stroke-width="6" fill="none"/>
+      <path d="M108 170q75 27 192-18l-6-38-183 16Z" fill="#1eab9b" opacity=".38"/>
+      <g fill="#36b7a3"><ellipse cx="123" cy="234" rx="16" ry="9"/><ellipse cx="280" cy="228" rx="15" ry="8"/></g>
+      <path d="m115 236 4-6m6 7 4-6m145-2 4-6m6 7 4-6" fill="none" stroke="#abffe1" stroke-width="3"/>
+    </g>
+    <g id="hoed" transform="rotate(-7 200 112)">
+      <path d="M90 123C35 154 12 70 30 55q12-9 49 14M291 123c57 24 92-64 75-76q-7-6-56 22" fill="#091e2c" stroke="#87fadd" stroke-width="6"/>
+      <path d="M104 124C52 108 66 153 38 173l29-5-3 15q33-11 40-59" fill="#ff6850"/>
+      <path d="M99 130c-36-16-49 11-78-7l10 16-13 4c34 20 58-10 81-3" fill="#e44b43"/>
+      <path d="M80 111q4 22 17 39 105-16 205 0l11-41Z" fill="#ff755d"/>
+      <path d="M86 129q132-25 222 0" fill="none" stroke="#d6423f" stroke-width="8"/>
+      <path d="M33 59C63 90 98 80 119 48 147 5 171 6 200 6c57 0 63 44 93 57 23 10 54-3 71-14-6 28-28 63-56 79-49-12-159-16-221 1Q44 111 33 59Z" fill="url(#vilt)" stroke="#9effde" stroke-width="6"/>
+      <path d="M47 81q39 34 101-8Q107 126 67 110Zm218-7q33 29 79 5l-20 24q-33 10-59-29" fill="#256271" opacity=".6"/>
+      <path d="M51 83q41 25 86-27c32-42 80-51 116-7 28 35 55 48 94 22" fill="none" stroke="#ffc84b" stroke-width="7"/>
+      <path d="M69 100q18 5 32 0m188 2q20 6 40-3" fill="none" stroke="#ffe394" stroke-width="3" stroke-dasharray="6 7"/>
+      <g transform="rotate(13 193 74)">
+        <path d="m193 34 12 25 29 2-22 20 5 27-25-13-26 13 6-29-21-19 29-2Z" fill="#ffce49" stroke="#ffd862" stroke-width="3"/>
+        <path d="m169 66 16-2 7-13m10 33 5 12" stroke="#fff4b6" stroke-width="4" fill="none"/>
+      </g>
+      <path d="m114 116 5 12m6-14 5 12m6-14 5 13" fill="none" stroke="#ffd877" stroke-width="4"/>
+    </g>
+    <g id="baard">
+      <path d="M106 242c16 9 27-4 35-9 35-20 66 9 96-3 18-7 40 14 55 1 6 39-2 70-24 84l12 2c-9 22-29 28-50 24q-9 27-47 34c8-13 8-21-2-26-29 3-49-16-53-33l14 3c-27-15-40-46-36-77Z" fill="#2bb5a1" opacity=".63" transform="translate(-2 8)"/>
+      <path d="M106 242c16 9 27-4 35-9 35-20 66 9 96-3 18-7 40 14 55 1 6 39-2 70-24 84l12 2c-9 22-29 28-50 24q-9 27-47 34c8-13 8-21-2-26-29 3-49-16-53-33l14 3c-27-15-40-46-36-77Z" fill="url(#schuim)"/>
+      <path d="M126 277q8 20 28 25m-3 16q10 14 28 14m18-22q18 2 27-6m27 1q17-7 20-23m-66 66q10-6 12-17" stroke="#83e9c9" stroke-width="5" fill="none"/>
+      <path d="M204 249c-24 35-82 34-90 4 25 10 41-31 87-17 36-19 72 22 87 1-3 34-59 39-84 12" fill="#8de5c6"/>
+      <path d="M203 241c-16 30-92 32-92-2 28 18 54-33 90-6 36-32 68 18 90-7 2 32-59 46-88 15" fill="#ffffef"/>
+      <path d="M183 230c4-17 36-19 40-4s-30 27-40 4" fill="#ff8b6a"/>
+      <path d="m194 225 6-2" stroke="#ffe5ae" stroke-width="5"/>
+    </g>
+    <g id="ogen">
+      <ellipse id="oog-l" cx="163" cy="206" rx="34" ry="32" fill="#fffff4" stroke="#146361" stroke-width="4"/>
+      <ellipse id="oog-r" cx="240" cy="198" rx="33" ry="34" fill="#fffff4" stroke="#146361" stroke-width="4"/>
+      <g id="pupil-l" fill="#092736"><ellipse cx="174" cy="204" rx="13" ry="17"/><circle cx="179" cy="198" r="4.5" fill="white"/></g>
+      <g id="pupil-r" fill="#092736"><ellipse cx="246" cy="195" rx="13" ry="17"/><circle cx="251" cy="189" r="4.5" fill="white"/></g>
+      <path id="ooglid-l" d="M129 206a34 32 0 1 1 68 0q-34 12-68 0" fill="#83efcf" stroke="#146361" stroke-width="4" opacity="0"/>
+      <path id="ooglid-r" d="M207 198a33 34 0 1 1 66 0q-33 12-66 0" fill="#83efcf" stroke="#146361" stroke-width="4" opacity="0"/>
+    </g>
+    <g id="wenkbrauwen" stroke="#103b43" stroke-width="10" fill="none">
+      <path id="wenk-l" d="M132 173q22 0 35-16"/>
+      <path id="wenk-r" d="M217 148q13 10 38 6"/>
+    </g>
+    <g fill="#092735">
+      <g id="mond-dicht"><path d="M180 283c10-20 24 1 33-9q9-8 16 2" fill="none" stroke="#092735" stroke-width="8"/></g>
+    </g>
+  </g>
+</svg>

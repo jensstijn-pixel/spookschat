@@ -1,0 +1,113 @@
+@font-face {
+  font-family: Figtree;
+  src: url("../fonts/figtree.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Fraunces;
+  src: url("../fonts/fraunces.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --papier: #f8fcf8;
+  --inkt: #092b36;
+  --tekst: #334e54;
+  --zee: #006d60;
+  --zee-diep: #00463f;
+  --water: #d9f6ec;
+  --lijn: #bbd2ca;
+  --vlag: #ff7157;
+  --nacht: #052b36;
+  --schuim: #f8fff4;
+  --gloed: #93ffda;
+  --licht: #c9f3e7;
+  --geel: #ffe365;
+  --oker: #c98921;
+  --kop: Fraunces, Georgia, serif;
+  --basis: Figtree, Arial, sans-serif;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s8: 32px;
+  --s10: 40px;
+  --hoek: 12px;
+  --knop-hoek: 17px;
+  --rond: 50%;
+  --zacht: cubic-bezier(.22,.75,.22,1);
+  --veer: cubic-bezier(.18,.84,.34,1.22);
+}
+.ouder, .kind {
+  --raak: 48px;
+  font: 500 18px/1.4 var(--basis);
+  color: var(--inkt);
+  background: var(--papier);
+}
+.kind {
+  --raak: 64px;
+  background: var(--nacht) url("../img/diepzee.svg") center/cover no-repeat;
+  color: var(--schuim);
+  font-weight: 700;
+}
+.kop, h1, h2, .merk {
+  font-family: var(--kop);
+  font-weight: 745;
+  font-variation-settings: "opsz" 38, "SOFT" 58, "WONK" 1;
+  letter-spacing: -.022em;
+  font-size: 34px;
+  line-height: 1.1;
+}
+.kind h2, .kind .kop { font-size: 40px; line-height: 1.09; }
+button, .knop {
+  min-width: var(--raak);
+  min-height: var(--raak);
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s3);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .16s var(--veer), background-color .18s var(--zacht);
+}
+.knop {
+  width: 100%;
+  min-height: 58px;
+  font: 800 19px/1.15 var(--basis);
+  border-radius: var(--knop-hoek);
+  background: var(--zee);
+  color: white;
+  box-shadow: 0 4px var(--zee-diep);
+  padding: var(--s3) var(--s4);
+}
+.kind .knop {
+  background: var(--geel);
+  color: var(--inkt);
+  min-height: 68px;
+  box-shadow: 0 4px var(--oker);
+  font-size: 23px;
+}
+.knop.tweede {
+  color: var(--zee);
+  background: transparent;
+  box-shadow: none;
+}
+.kind .tweede { color: var(--schuim); font-size: 20px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: -6px; }
+button:active, .knop:active { transform: translateY(3px); }
+button:disabled { cursor: default; }
+@media (prefers-reduced-motion: reduce) {
+  button, .knop { transition: none; }
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spookschat</title>
+  <meta name="description" content="Een speurtocht voor je kinderfeestje. Geen printer, vijf minuten klaarzetten.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#def9ed">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Spookschat">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/icoon.svg">
+  <link rel="apple-touch-icon" href="img/icoon-180.png">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="bibliotheek" aria-hidden="true">
+  <defs>
+    <symbol id="i-Koelkast" viewBox="0 0 48 48"><path d="M12 41V9Q12 6 16 6H32Q36 6 36 10V41ZM12 20H36M18 12V15M18 26V31M16 42V44M32 42V44"/></symbol>
+    <symbol id="i-Wasmachine" viewBox="0 0 48 48"><path d="M9 42V6H39V42ZM9 15H39M15 10H20M32 10H33M34 28A10 10 0 1 1 14 28A10 10 0 0 1 34 28ZM15 29Q20 26 24 29T33 29"/></symbol>
+    <symbol id="i-Bank" viewBox="0 0 48 48"><path d="M10 22V15Q10 10 16 10H32Q38 10 38 15V22M11 36H37Q43 36 43 31V24A4 4 0 0 0 35 24V28H13V24A4 4 0 0 0 5 24V31Q5 36 11 36ZM24 11V27M11 37V40M37 37V40"/></symbol>
+    <symbol id="i-Kapstok" viewBox="0 0 48 48"><path d="M24 39V19Q31 19 30 12A6 6 0 1 0 18 12M24 19 5 33Q2 37 8 37H40Q46 37 43 33L24 19"/></symbol>
+    <symbol id="i-Eettafel" viewBox="0 0 48 48"><path d="M5 16 43 15 43 22H5ZM10 22 9 40M38 22 39 40M16 22V34M32 22V34M17 10Q24 20 31 10Z"/></symbol>
+    <symbol id="i-Boekenkast" viewBox="0 0 48 48"><path d="M8 41V6H40V41ZM9 23H39M14 12V22M19 11V22M24 14V22M29 12 33 22M14 29V40M20 27V40M28 34H38M25 29H38"/></symbol>
+    <symbol id="i-Spiegel" viewBox="0 0 48 48"><path d="M35 21C35 1 13 1 13 21S35 41 35 21ZM8 20C8 47 40 47 40 20M24 40V44M17 44H31M19 19 25 13M21 25 28 18"/></symbol>
+    <symbol id="i-Douche" viewBox="0 0 48 48"><path d="M9 41V14C9 3 25 3 25 13M15 23Q15 13 25 13T35 23ZM12 23H38M18 29 17 32M25 29V32M32 29 33 32M16 38 15 40M25 38V40M34 38 35 40"/></symbol>
+    <symbol id="i-Wc" viewBox="0 0 48 48"><path d="M8 6H18V24H8ZM12 11H14M8 24H41Q41 33 30 35L32 41H12L15 34Q8 31 8 24ZM15 34H24M23 20H39"/></symbol>
+    <symbol id="i-Bed" viewBox="0 0 48 48"><path d="M5 10V39M43 39V27H5M5 34H43M11 26V21Q11 17 15 17H20V26M20 19H37Q43 19 43 27"/></symbol>
+    <symbol id="i-Schoenen" viewBox="0 0 48 48"><path d="M6 17 15 14Q17 23 25 18L32 25Q44 26 43 34V36H5ZM6 31H42M26 20 22 24M31 24 28 27M20 11 29 9 36 15 41 17Q45 18 44 22"/></symbol>
+    <symbol id="i-Televisie" viewBox="0 0 48 48"><path d="M5 11H43V35H5ZM24 35V40M15 41H33M12 22 17 17M13 28 23 18"/></symbol>
+    <symbol id="i-volgende" viewBox="0 0 48 48"><path d="M7 24H41M27 10 41 24 27 38"/></symbol>
+    <symbol id="i-terug" viewBox="0 0 48 48"><path d="M41 24H7M21 10 7 24 21 38"/></symbol>
+    <symbol id="i-vink" viewBox="0 0 48 48"><path d="M7 24 18 35 41 11"/></symbol>
+    <symbol id="i-min" viewBox="0 0 48 48"><path d="M9 24H39"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 48 48"><path d="M9 24H39M24 9V39"/></symbol>
+    <symbol id="i-geluid" viewBox="0 0 48 48"><path d="M5 17H13L24 8V40L13 31H5ZM31 16Q40 24 31 32M37 10Q52 24 37 38"/></symbol>
+    <symbol id="i-opnieuw" viewBox="0 0 48 48"><path d="M8 19A17 17 0 1 1 10 35M6 7 7 21 21 19"/></symbol>
+    <symbol id="i-vinger" viewBox="0 0 48 48"><path d="M8 24A16 16 0 0 1 40 24L39 30M10 12Q23-2 37 11M6 32Q13 30 13 24A11 11 0 0 1 35 24Q35 33 31 40M10 36Q18 32 18 24A6 6 0 0 1 30 24Q30 34 24 43M16 40Q24 33 24 24"/></symbol>
+    <symbol id="i-trom" viewBox="0 0 48 48"><path d="M7 20Q23 29 41 20V37Q25 47 7 37ZM7 20Q20 13 41 20M8 22 16 40 24 24 33 40 40 22M6 5 21 16M43 5 30 14M6 5 8 6M43 5 41 6"/></symbol>
+    <symbol id="i-stralen" viewBox="0 0 48 48"><path d="M42 8 32 18M41 36 30 30M21 8 20 14"/></symbol>
+    <symbol id="i-ster" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M49 10 61 38 92 39 68 59 76 90 49 73 21 91 30 58 7 38 38 37 49 10"/>
+</symbol>
+    <symbol id="i-vis" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M70 49Q41 9 10 48Q40 91 70 49L91 29 89 74 70 49M29 46l1 1"/>
+</symbol>
+    <symbol id="i-maan" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M56 9C-2 14 7 96 63 89Q83 86 91 65C52 79 31 35 56 9"/>
+</symbol>
+    <symbol id="i-oog" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 49Q48-9 93 50Q51 109 8 49M65 50C64 29 35 30 35 50S65 70 65 50"/>
+</symbol>
+    <symbol id="i-kroon" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M19 79 9 28 34 50 51 15 67 48 92 26 82 78 19 79"/>
+</symbol>
+    <symbol id="i-bliksem" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M53 9 20 57 46 56 34 92 83 39 55 41 73 9 53 9"/>
+</symbol>
+    <symbol id="i-anker" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M50 32C34 32 34 9 49 9S66 32 50 32L49 89M29 46 70 45M11 59Q48 118 88 58M12 74 10 57 27 60M72 60 89 56 88 73"/>
+</symbol>
+    <symbol id="i-sleutel" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M45 56C19 68 1 36 18 19S67 19 55 46L90 81 79 92 69 82 62 89 54 80 61 73 45 56M29 30l2 2"/>
+</symbol>
+      <symbol id="i-Plant" viewBox="0 0 48 48"><path d="M15 30H33L30 43H18ZM24 30V16M24 20Q12 20 11 9 23 9 24 20M24 24Q35 24 37 13 26 13 24 24"/></symbol>
+    <symbol id="i-Trap" viewBox="0 0 48 48"><path d="M5 41H14V33H22V25H30V17H38V9H43M5 41H43V9"/></symbol>
+    <symbol id="i-Voordeur" viewBox="0 0 48 48"><path d="M12 43V7Q12 5 14 5H34Q36 5 36 7V43M7 43H41M18 12H30V21H18ZM30 28V30"/></symbol>
+    <symbol id="i-Gordijn" viewBox="0 0 48 48"><path d="M5 7H43M9 7Q12 26 8 41H20Q23 24 19 7M39 7Q36 26 40 41H28Q25 24 29 7M14 10V37M34 10V37"/></symbol>
+    <symbol id="i-Prullenbak" viewBox="0 0 48 48"><path d="M9 13H39M19 13V8H29V13M12 13 15 42H33L36 13M20 20 21 35M28 20 27 35"/></symbol>
+    <symbol id="i-Deurmat" viewBox="0 0 48 48"><path d="M5 16H43V34H5ZM10 21H38V29H10ZM5 16 3 14M5 34 3 36M43 16 45 14M43 34 45 36"/></symbol>
+    <symbol id="i-Kledingkast" viewBox="0 0 48 48"><path d="M9 41V6H39V41ZM24 6V41M20 21V26M28 21V26M12 41V44M36 41V44"/></symbol>
+    <symbol id="i-Fiets" viewBox="0 0 48 48"><path d="M20 32A8 8 0 1 1 4 32A8 8 0 0 1 20 32ZM44 32A8 8 0 1 1 28 32A8 8 0 0 1 44 32ZM12 32 19 17H32L24 32H12M36 32 31 12H36M16 14H22M19 17 24 32"/></symbol>
+    <symbol id="i-ouder" viewBox="0 0 48 48"><path d="M24 5 40 11V23Q40 37 24 43 8 37 8 23V11ZM17 24 22 29 32 18"/></symbol>
+    <symbol id="i-zoek" viewBox="0 0 48 48"><path d="M31 20A11 11 0 1 1 9 20A11 11 0 0 1 31 20ZM28 28 41 41"/></symbol>
+    <symbol id="i-lamp" viewBox="0 0 48 48"><path d="M17 33Q17 28 13 24A14 14 0 1 1 35 24Q31 28 31 33ZM18 39H30M21 44H27"/></symbol>
+    <symbol id="i-deel" viewBox="0 0 48 48"><path d="M24 30V6M15 14 24 5 33 14M12 22H8V42H40V22H36"/></symbol>
+    <symbol id="i-kist" viewBox="0 0 48 48"><path d="M6 21Q6 9 16 9H32Q42 9 42 21ZM6 21V40H42V21M20 21V28H28V21M6 21H42"/></symbol>
+    <symbol id="i-kruis" viewBox="0 0 48 48"><path d="M12 12 36 36M36 12 12 36"/></symbol>
+    <symbol id="i-kopie" viewBox="0 0 48 48"><path d="M16 16H40V42H16ZM32 16V7H8V32H16"/></symbol>
+  </defs>
+</svg>
+<main id="app"><noscript>Spookschat heeft JavaScript nodig.</noscript></main>
+<div id="paneel" hidden></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

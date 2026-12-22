@@ -7,15 +7,18 @@ export const instel = { stem: true };
 
 export async function laad() { try { monden = await (await fetch('audio/monden.json')).json(); } catch { monden = {}; } }
 export const zetMond = (f) => { opMond = f; };
+let opBlok = () => {}; export const bijBlokkade = (f) => { opBlok = f; };
 
 // Aanroepen binnen de eerste tik van de gebruiker.
 export function ontgrendel() {
   try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
   try { ctx ??= new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state !== 'running') ctx.resume(); } catch {}
-  if (gezegend) return; gezegend = true;
+  // Werd de stem net geblokkeerd? Dan mag hij nu, binnen deze tik, alsnog.
+  if (bezig?.geblokkeerd) { const b = bezig; b.geblokkeerd = false; el.play().then(() => { if (bezig === b) { gezegend = true; clearTimeout(b.klok); b.vangnet(); mondLus(b.id); } }).catch(() => { b.geblokkeerd = true; }); }
+  if (gezegend) return;
   // Een tel stilte binnen de tik: daarna mag dit element op de iPhone ook uit zichzelf praten.
   if (!bezig) { el.src = STILTE; el.play().catch(() => {}); }
-  fetch('audio/vrij_fx.mp3').then((r) => r.arrayBuffer()).then((b) => ctx?.decodeAudioData(b, (x) => (vrij = x))).catch(() => {});
+  if (!vrij) fetch('audio/vrij_fx.mp3').then((r) => r.arrayBuffer()).then((b) => ctx?.decodeAudioData(b, (x) => (vrij = x))).catch(() => {});
 }
 
 function mondLus(id) {
@@ -38,8 +41,8 @@ export function zeg(id) {
     if (!instel.stem) return lees();
     el.onended = () => af(true); el.onerror = lees;
     el.src = `audio/${id}.mp3`;
-    mijn.klok = setTimeout(() => af(true), (duur + 6) * 1000); // vangnet als 'ended' nooit komt
-    el.play().then(() => mondLus(id)).catch(() => { if (bezig === mijn) lees(); });
+    mijn.vangnet = () => { mijn.klok = setTimeout(() => af(true), (duur + 6) * 1000); }; mijn.vangnet(); // als 'ended' nooit komt
+    el.play().then(() => { gezegend = true; mondLus(id); }).catch((e) => { if (bezig !== mijn) return; lees(); if (e?.name === 'NotAllowedError') { mijn.geblokkeerd = true; opBlok(); } });
   });
 }
 

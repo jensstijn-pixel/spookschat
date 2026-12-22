@@ -1,6 +1,6 @@
 import { PLEKKEN, KLUSSEN, SYMBOLEN, VERHAAL, REST_DOET, schoon } from './inhoud.js';
 import * as M from './motor.js';
-import { laad, zeg, stil, ontgrendel, fx, vrijKlank, instel } from './geluid.js';
+import { laad, zeg, stil, ontgrendel, fx, vrijKlank, instel, bijBlokkade } from './geluid.js';
 import { laadSpook, plaatsSpook, verwijderSpook, gevoel } from './spook.js';
 
 const app = document.getElementById('app'), paneel = document.getElementById('paneel');
@@ -302,6 +302,7 @@ document.addEventListener('submit', (e) => { e.preventDefault(); if (e.target.da
 // Het schildje opent pas na driekwart seconde vasthouden, zodat kinderen er niet per ongeluk in komen.
 let houd = 0; document.addEventListener('pointerdown', (e) => { const s = e.target.closest('.schild'); if (!s) return; ontgrendel(); s.classList.add('vast'); houd = setTimeout(() => { s.classList.remove('vast'); openPaneel(); }, 750); });
 for (const n of ['pointerup', 'pointercancel']) document.addEventListener(n, () => { if (!$('.schild.vast')) return; clearTimeout(houd); $('.schild').classList.remove('vast'); melding('Volwassene? Houd het schildje ingedrukt'); });
+bijBlokkade(() => melding('Tik op het scherm voor geluid')); document.addEventListener('touchend', ontgrendel, { passive: true });
 document.addEventListener('contextmenu', (e) => { if (e.target.closest('.kind')) e.preventDefault(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !paneel.hidden) sluitPaneel(); if (e.target.closest?.('.schild') && e.key === 'Enter') openPaneel(); });
 
